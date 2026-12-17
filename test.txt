@@ -1,0 +1,2 @@
+Hello,
+This is the first commit from new machine.
